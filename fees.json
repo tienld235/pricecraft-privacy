@@ -1,0 +1,258 @@
+{
+  "v": 1,
+  "date": "2026-12-15",
+  "presets": {
+    "USD": [
+      {
+        "key": "etsy",
+        "percentBp": 650,
+        "fixedCents": 20,
+        "payPercentBp": 300,
+        "payFixedCents": 25
+      },
+      {
+        "key": "amazon",
+        "percentBp": 1500,
+        "fixedCents": 0,
+        "payPercentBp": 0,
+        "payFixedCents": 0
+      },
+      { "key": "ebay", "percentBp": 1360, "fixedCents": 0, "payPercentBp": 0, "payFixedCents": 40 }
+    ],
+    "CAD": [
+      {
+        "key": "etsy",
+        "percentBp": 700,
+        "fixedCents": 28,
+        "payPercentBp": 300,
+        "payFixedCents": 25
+      }
+    ],
+    "AUD": [
+      {
+        "key": "etsy",
+        "percentBp": 650,
+        "fixedCents": 30,
+        "payPercentBp": 300,
+        "payFixedCents": 25
+      }
+    ],
+    "GBP": [
+      {
+        "key": "etsy",
+        "percentBp": 698,
+        "fixedCents": 16,
+        "payPercentBp": 400,
+        "payFixedCents": 20
+      },
+      {
+        "key": "amazon",
+        "percentBp": 1200,
+        "fixedCents": 0,
+        "payPercentBp": 0,
+        "payFixedCents": 0
+      },
+      { "key": "ebay", "percentBp": 1325, "fixedCents": 0, "payPercentBp": 0, "payFixedCents": 40 }
+    ],
+    "EUR": [
+      {
+        "key": "etsy",
+        "percentBp": 650,
+        "fixedCents": 18,
+        "payPercentBp": 400,
+        "payFixedCents": 30
+      },
+      {
+        "key": "amazon",
+        "percentBp": 1200,
+        "fixedCents": 0,
+        "payPercentBp": 0,
+        "payFixedCents": 0
+      },
+      { "key": "ebay", "percentBp": 1400, "fixedCents": 0, "payPercentBp": 0, "payFixedCents": 45 }
+    ],
+    "BRL": [
+      {
+        "key": "shopee",
+        "percentBp": 2000,
+        "fixedCents": 450,
+        "payPercentBp": 0,
+        "payFixedCents": 0,
+        "shipFee": false,
+        "tiers": [
+          { "from": 8000, "percentBp": 1400, "fixedCents": 1600 },
+          { "from": 10000, "percentBp": 1400, "fixedCents": 2000 },
+          { "from": 20000, "percentBp": 1400, "fixedCents": 2600 }
+        ]
+      },
+      {
+        "key": "mercado",
+        "percentBp": 1100,
+        "fixedCents": 0,
+        "payPercentBp": 0,
+        "payFixedCents": 0,
+        "shipFee": false
+      }
+    ],
+    "MXN": [
+      {
+        "key": "mercado",
+        "percentBp": 1500,
+        "fixedCents": 2500,
+        "payPercentBp": 0,
+        "payFixedCents": 0,
+        "shipFee": false,
+        "tiers": [
+          { "from": 9900, "percentBp": 1500, "fixedCents": 3000 },
+          { "from": 14900, "percentBp": 1500, "fixedCents": 3700 },
+          { "from": 29900, "percentBp": 1500, "fixedCents": 0 }
+        ]
+      },
+      {
+        "key": "etsy",
+        "percentBp": 650,
+        "fixedCents": 360,
+        "payPercentBp": 450,
+        "payFixedCents": 800
+      }
+    ],
+    "ARS": [
+      {
+        "key": "mercado",
+        "percentBp": 1500,
+        "fixedCents": 90000,
+        "payPercentBp": 0,
+        "payFixedCents": 0,
+        "shipFee": false,
+        "tiers": [
+          { "from": 1200100, "percentBp": 1500, "fixedCents": 180000 },
+          { "from": 3300100, "percentBp": 1500, "fixedCents": 0 }
+        ]
+      }
+    ],
+    "COP": [
+      {
+        "key": "mercado",
+        "percentBp": 1200,
+        "fixedCents": 0,
+        "payPercentBp": 0,
+        "payFixedCents": 0,
+        "shipFee": false
+      }
+    ],
+    "CLP": [
+      {
+        "key": "mercado",
+        "percentBp": 1100,
+        "fixedCents": 0,
+        "payPercentBp": 0,
+        "payFixedCents": 0,
+        "shipFee": false
+      }
+    ],
+    "PEN": [
+      {
+        "key": "mercado",
+        "percentBp": 1450,
+        "fixedCents": 0,
+        "payPercentBp": 0,
+        "payFixedCents": 0,
+        "shipFee": false
+      }
+    ],
+    "IDR": [
+      {
+        "key": "shopee",
+        "percentBp": 900,
+        "fixedCents": 0,
+        "payPercentBp": 0,
+        "payFixedCents": 125000,
+        "shipFee": false
+      },
+      {
+        "key": "tokopedia",
+        "percentBp": 1400,
+        "fixedCents": 0,
+        "payPercentBp": 0,
+        "payFixedCents": 125000,
+        "shipFee": false
+      },
+      {
+        "key": "tiktok",
+        "percentBp": 1400,
+        "fixedCents": 0,
+        "payPercentBp": 0,
+        "payFixedCents": 125000,
+        "shipFee": false
+      }
+    ],
+    "VND": [
+      {
+        "key": "shopee",
+        "percentBp": 1400,
+        "fixedCents": 0,
+        "payPercentBp": 600,
+        "payFixedCents": 300000,
+        "shipFee": false
+      },
+      {
+        "key": "tiktok",
+        "percentBp": 1400,
+        "fixedCents": 0,
+        "payPercentBp": 600,
+        "payFixedCents": 300000,
+        "shipFee": false
+      },
+      {
+        "key": "etsy",
+        "percentBp": 774,
+        "fixedCents": 520000,
+        "payPercentBp": 450,
+        "payFixedCents": 1150000
+      }
+    ],
+    "PHP": [
+      {
+        "key": "shopee",
+        "percentBp": 1075,
+        "fixedCents": 0,
+        "payPercentBp": 224,
+        "payFixedCents": 500,
+        "shipFee": false
+      },
+      {
+        "key": "etsy",
+        "percentBp": 650,
+        "fixedCents": 1200,
+        "payPercentBp": 450,
+        "payFixedCents": 2500
+      }
+    ],
+    "MYR": [
+      {
+        "key": "shopee",
+        "percentBp": 1080,
+        "fixedCents": 0,
+        "payPercentBp": 378,
+        "payFixedCents": 54,
+        "shipFee": false
+      },
+      {
+        "key": "etsy",
+        "percentBp": 650,
+        "fixedCents": 90,
+        "payPercentBp": 450,
+        "payFixedCents": 200
+      }
+    ],
+    "INR": [
+      {
+        "key": "etsy",
+        "percentBp": 655,
+        "fixedCents": 1700,
+        "payPercentBp": 500,
+        "payFixedCents": 2500
+      }
+    ]
+  }
+}
