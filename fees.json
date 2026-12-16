@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "presets": {
     "USD": [
       {
@@ -17,7 +17,14 @@
         "payPercentBp": 0,
         "payFixedCents": 0
       },
-      { "key": "ebay", "percentBp": 1360, "fixedCents": 0, "payPercentBp": 0, "payFixedCents": 40 }
+      {
+        "key": "ebay",
+        "percentBp": 1360,
+        "fixedCents": 0,
+        "payPercentBp": 0,
+        "payFixedCents": 40,
+        "small": { "upTo": 1000, "payFixedCents": 30 }
+      }
     ],
     "CAD": [
       {
@@ -52,7 +59,14 @@
         "payPercentBp": 0,
         "payFixedCents": 0
       },
-      { "key": "ebay", "percentBp": 1325, "fixedCents": 0, "payPercentBp": 0, "payFixedCents": 40 }
+      {
+        "key": "ebay",
+        "percentBp": 1325,
+        "fixedCents": 0,
+        "payPercentBp": 0,
+        "payFixedCents": 40,
+        "small": { "upTo": 1000, "payFixedCents": 30 }
+      }
     ],
     "EUR": [
       {
@@ -69,7 +83,14 @@
         "payPercentBp": 0,
         "payFixedCents": 0
       },
-      { "key": "ebay", "percentBp": 1400, "fixedCents": 0, "payPercentBp": 0, "payFixedCents": 45 }
+      {
+        "key": "ebay",
+        "percentBp": 1400,
+        "fixedCents": 0,
+        "payPercentBp": 0,
+        "payFixedCents": 45,
+        "small": { "upTo": 1000, "payFixedCents": 35 }
+      }
     ],
     "BRL": [
       {
